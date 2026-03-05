@@ -2,3 +2,4 @@ node_modules
 .env
 vercel.json
 firebase-admin-server-token.json
+.vercel
